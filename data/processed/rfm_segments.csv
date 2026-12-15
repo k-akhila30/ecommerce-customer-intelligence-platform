@@ -1,0 +1,7 @@
+segment,customers,historical_revenue,avg_churn_probability,observed_churn_rate
+Champions,1420,9789956.08,0.324,0.238
+Loyal,792,1683627.59,0.6651,0.4785
+At Risk,580,1089425.71,0.8143,0.6879
+Needs Attention,1123,525456.46,0.857,0.7507
+Hibernating,871,353847.51,0.9329,0.8772
+New / Promising,470,248752.34,0.6646,0.5234
