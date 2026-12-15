@@ -1,0 +1,2 @@
+purchase_lines,orders,customers,revenue_gbp,first_date,last_date,countries,repeat_buyer_rate,avg_order_value_gbp
+776589,36604,5852,17068808.72,2009-12-01,2011-12-09,41,0.7235,466.31
