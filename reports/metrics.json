@@ -1,0 +1,118 @@
+{
+  "dataset": "UCI Online Retail II (CC BY 4.0, DOI 10.24432/C5CG6D)",
+  "kpis": {
+    "purchase_lines": 776589,
+    "orders": 36604,
+    "customers": 5852,
+    "revenue_gbp": 17068808.72,
+    "first_date": "2009-12-01",
+    "last_date": "2011-12-09",
+    "countries": 41,
+    "repeat_buyer_rate": 0.7235,
+    "avg_order_value_gbp": 466.31
+  },
+  "top_decile_revenue_share": 0.6389,
+  "train_snapshot": "2011-03-31",
+  "test_snapshot": "2011-09-09",
+  "horizon_days": 90,
+  "train_customers": 4691,
+  "test_customers": 5256,
+  "train_churn_rate": 0.6478,
+  "test_churn_rate": 0.5649,
+  "models": [
+    {
+      "name": "Logistic regression (baseline)",
+      "roc_auc": 0.7928,
+      "pr_auc": 0.8106,
+      "precision": 0.6693,
+      "recall": 0.9272,
+      "f1": 0.7775,
+      "brier": 0.1826,
+      "threshold": 0.2891,
+      "tp": 2753,
+      "fp": 1360,
+      "tn": 927,
+      "fn": 216
+    },
+    {
+      "name": "LightGBM",
+      "roc_auc": 0.7983,
+      "pr_auc": 0.8186,
+      "precision": 0.6745,
+      "recall": 0.9303,
+      "f1": 0.782,
+      "brier": 0.1933,
+      "threshold": 0.4827,
+      "tp": 2762,
+      "fp": 1333,
+      "tn": 954,
+      "fn": 207
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "mean_gap_days",
+      "importance": 0.0917
+    },
+    {
+      "feature": "recency_days",
+      "importance": 0.0822
+    },
+    {
+      "feature": "distinct_products",
+      "importance": 0.08
+    },
+    {
+      "feature": "revenue_per_tenure_day",
+      "importance": 0.0733
+    },
+    {
+      "feature": "avg_unit_price",
+      "importance": 0.0728
+    }
+  ],
+  "segments": [
+    {
+      "segment": "Champions",
+      "customers": 1420,
+      "historical_revenue": 9789956.08,
+      "avg_churn_probability": 0.324,
+      "observed_churn_rate": 0.238
+    },
+    {
+      "segment": "Loyal",
+      "customers": 792,
+      "historical_revenue": 1683627.59,
+      "avg_churn_probability": 0.6651,
+      "observed_churn_rate": 0.4785
+    },
+    {
+      "segment": "At Risk",
+      "customers": 580,
+      "historical_revenue": 1089425.71,
+      "avg_churn_probability": 0.8143,
+      "observed_churn_rate": 0.6879
+    },
+    {
+      "segment": "Needs Attention",
+      "customers": 1123,
+      "historical_revenue": 525456.46,
+      "avg_churn_probability": 0.857,
+      "observed_churn_rate": 0.7507
+    },
+    {
+      "segment": "Hibernating",
+      "customers": 871,
+      "historical_revenue": 353847.51,
+      "avg_churn_probability": 0.9329,
+      "observed_churn_rate": 0.8772
+    },
+    {
+      "segment": "New / Promising",
+      "customers": 470,
+      "historical_revenue": 248752.34,
+      "avg_churn_probability": 0.6646,
+      "observed_churn_rate": 0.5234
+    }
+  ]
+}
